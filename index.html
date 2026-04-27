@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Form Login -->
+    <form onsubmit="return validasiLogin(event)">
+        <table border="0" cellspacing="0" cellpadding="5">
+            <tr>
+                <th colspan="2">Login</th>
+            </tr>
+            <tr>
+                <td><label>Username</label></td>
+                <td><input type="text" id="loginUser" placeholder="username"></td>
+            </tr>
+            <tr>
+                <td><label>Password</label></td>
+                <td><input type="password" id="loginPass" placeholder="password"></td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <input type="checkbox" id="remember1">
+                    <label for="remember1">Remember me</label>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2"><input type="submit" value="login"></td>
+            </tr>
+        </table>
+    </form>
+
+    <br>
+
+    <!-- Form SignUp -->
+    <form>
+        <table border="0" cellspacing="0" cellpadding="5">
+            <tr>
+                <th colspan="2">SignUp</th>
+            </tr>
+            <tr>
+                <td><label>Username</label></td>
+                <td><input type="text" placeholder="username"></td>
+            </tr>
+            <tr>
+                <td><label>Email</label></td>
+                <td><input type="email" placeholder="your email"></td>
+            </tr>
+            <tr>
+                <td><label>Password</label></td>
+                <td><input type="password" placeholder="password"></td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <input type="checkbox" id="remember2">
+                    <label for="remember2">Remember me</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label>Jenis Kelamin</label></td>
+                <td>
+                    <input type="radio" name="gender" id="laki" value="laki-laki">
+                    <label for="laki">Laki-laki</label>
+                    <input type="radio" name="gender" id="perempuan" value="perempuan">
+                    <label for="perempuan">Perempuan</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label>Agama</label></td>
+                <td>
+                    <select>
+                        <option value="islam">Islam</option>
+                        <option value="kristen">Kristen</option>
+                        <option value="katolik">Katolik</option>
+                        <option value="hindu">Hindu</option>
+                        <option value="buddha">Buddha</option>
+                        <option value="konghucu">Konghucu</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label>Tanggal Lahir</label></td>
+                <td><input type="date"></td>
+            </tr>
+            <tr>
+                <td><label>Umur</label></td>
+                <td><input type="text" placeholder="Umur..."></td>
+            </tr>
+            <tr>
+                <td><label>Upload File</label></td>
+                <td><input type="file" id="inputFile" onchange="alert('File Sukses di Upload')"></td>
+            </tr>
+            <tr>
+                <td><label>Alamat</label></td>
+                <td><textarea rows="6" cols="30"></textarea></td>
+            </tr>
+            <tr>
+                <td colspan="2"><input type="submit" value="daftar"></td>
+            </tr>
+        </table>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
